@@ -1,0 +1,14 @@
+# Clean, readable light theme — one green accent, system fonts, generous whitespace.
+[theme]
+base = "light"
+primaryColor = "#1b7837"               # single accent (China-EV green)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6F3"   # sidebar / cards
+textColor = "#16241D"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,40 @@
+country,period,brand_raw,brand,is_china,china_group,china_category,powertrain_raw,powertrain,model_raw,model,units,reg_basis,source,vintage
+IT,2025-11,MG,MG,True,SAIC,brand,n/d,unknown,,,3636,new,mit,2026-06-18
+IT,2025-11,BYD,BYD,True,BYD,brand,n/d,unknown,,,3526,new,mit,2026-06-18
+IT,2025-11,OMODA/JAECOO,Omoda,True,Chery,brand,n/d,unknown,,,2204,new,mit,2026-06-18
+IT,2025-11,DR/EVO,DR,True,DR Automobiles,rebadge,n/d,unknown,,,2170,new,mit,2026-06-18
+IT,2025-11,VOLVO,Volvo,True,Geely,owned,n/d,unknown,,,1316,new,mit,2026-06-18
+IT,2025-11,LYNK&CO,Lynk & Co,True,Geely,brand,n/d,unknown,,,153,new,mit,2026-06-18
+IT,2025-11,SMART,Smart,True,Geely,owned,n/d,unknown,,,29,new,mit,2026-06-18
+IT,2025-11,TOYOTA/LEXUS,TOYOTA/LEXUS,False,,,n/d,unknown,,,11340,new,mit,2026-06-18
+IT,2025-11,FIAT,FIAT,False,,,n/d,unknown,,,10827,new,mit,2026-06-18
+IT,2025-11,VOLKSWAGEN,VOLKSWAGEN,False,,,n/d,unknown,,,8913,new,mit,2026-06-18
+IT,2025-11,DACIA,DACIA,False,,,n/d,unknown,,,7659,new,mit,2026-06-18
+IT,2025-11,BMW,BMW,False,,,n/d,unknown,,,6173,new,mit,2026-06-18
+IT,2025-11,AUDI,AUDI,False,,,n/d,unknown,,,6003,new,mit,2026-06-18
+IT,2025-11,RENAULT,RENAULT,False,,,n/d,unknown,,,5713,new,mit,2026-06-18
+IT,2025-11,PEUGEOT,PEUGEOT,False,,,n/d,unknown,,,4745,new,mit,2026-06-18
+IT,2025-11,CITROEN/DS,CITROEN/DS,False,,,n/d,unknown,,,4296,new,mit,2026-06-18
+IT,2025-11,CHRYSLER/JEEP/DODGE,CHRYSLER/JEEP/DODGE,False,,,n/d,unknown,,,4282,new,mit,2026-06-18
+IT,2025-11,HYUNDAI,HYUNDAI,False,,,n/d,unknown,,,4079,new,mit,2026-06-18
+IT,2025-11,MERCEDES,MERCEDES,False,,,n/d,unknown,,,4059,new,mit,2026-06-18
+IT,2025-11,FORD,FORD,False,,,n/d,unknown,,,3932,new,mit,2026-06-18
+IT,2025-11,KIA,KIA,False,,,n/d,unknown,,,3504,new,mit,2026-06-18
+IT,2025-11,ALTRE,ALTRE,False,,,n/d,unknown,,,3344,new,mit,2026-06-18
+IT,2025-11,SKODA,SKODA,False,,,n/d,unknown,,,3185,new,mit,2026-06-18
+IT,2025-11,OPEL,OPEL,False,,,n/d,unknown,,,2467,new,mit,2026-06-18
+IT,2025-11,CUPRA,CUPRA,False,,,n/d,unknown,,,2319,new,mit,2026-06-18
+IT,2025-11,NISSAN,NISSAN,False,,,n/d,unknown,,,2309,new,mit,2026-06-18
+IT,2025-11,SUZUKI,SUZUKI,False,,,n/d,unknown,,,2197,new,mit,2026-06-18
+IT,2025-11,ALFA ROMEO,ALFA ROMEO,False,,,n/d,unknown,,,1906,new,mit,2026-06-18
+IT,2025-11,MINI,MINI,False,,,n/d,unknown,,,1556,new,mit,2026-06-18
+IT,2025-11,TESLA MOTORS,TESLA MOTORS,False,,,n/d,unknown,,,1281,new,mit,2026-06-18
+IT,2025-11,MAZDA,MAZDA,False,,,n/d,unknown,,,1088,new,mit,2026-06-18
+IT,2025-11,HONDA,HONDA,False,,,n/d,unknown,,,1013,new,mit,2026-06-18
+IT,2025-11,LANCIA,LANCIA,False,,,n/d,unknown,,,911,new,mit,2026-06-18
+IT,2025-11,SEAT,SEAT,False,,,n/d,unknown,,,674,new,mit,2026-06-18
+IT,2025-11,PORSCHE,PORSCHE,False,,,n/d,unknown,,,611,new,mit,2026-06-18
+IT,2025-11,LAND ROVER,LAND ROVER,False,,,n/d,unknown,,,490,new,mit,2026-06-18
+IT,2025-11,SUBARU,SUBARU,False,,,n/d,unknown,,,189,new,mit,2026-06-18
+IT,2025-11,MASERATI,MASERATI,False,,,n/d,unknown,,,99,new,mit,2026-06-18
+IT,2025-11,MITSUBISHI,MITSUBISHI,False,,,n/d,unknown,,,24,new,mit,2026-06-18

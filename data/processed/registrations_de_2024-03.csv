@@ -1,0 +1,598 @@
+country,period,brand_raw,brand,is_china,china_group,china_category,powertrain_raw,powertrain,model_raw,model,units,reg_basis,source,vintage
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Plug-in-Hybrid,PHEV,XC60,,1324,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Hybrid (ohne Plug-in),HEV,XC60,,1003,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Hybrid (ohne Plug-in),HEV,XC40,,755,new,kba,2026-06-18
+DE,2024-03,SMART,Smart,True,Geely,owned,Elektro (BEV),BEV,FORTWO,,746,new,kba,2026-06-18
+DE,2024-03,SMART,Smart,True,Geely,owned,Elektro (BEV),BEV,1,,627,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Elektro (BEV),BEV,EX30,,626,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,andere,other,ZS,,586,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Elektro (BEV),BEV,XC40,,480,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Plug-in-Hybrid,PHEV,XC90,,476,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Hybrid (ohne Plug-in),HEV,60,,399,new,kba,2026-06-18
+DE,2024-03,POLESTAR,Polestar,True,Geely,owned,Elektro (BEV),BEV,2,,357,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,Elektro (BEV),BEV,ZS,,309,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,Elektro (BEV),BEV,4,,256,new,kba,2026-06-18
+DE,2024-03,GWM,GWM,True,Great Wall,brand,Elektro (BEV),BEV,FUNKY CAT,,232,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,andere,other,RX6,,212,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Hybrid (ohne Plug-in),HEV,XC90,,195,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,Elektro (BEV),BEV,5,,182,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Plug-in-Hybrid,PHEV,60,,158,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Elektro (BEV),BEV,C40,,155,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Hybrid (ohne Plug-in),HEV,90,,136,new,kba,2026-06-18
+DE,2024-03,SMART,Smart,True,Geely,owned,Elektro (BEV),BEV,3,,124,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Plug-in-Hybrid,PHEV,90,,108,new,kba,2026-06-18
+DE,2024-03,GWM,GWM,True,Great Wall,brand,Plug-in-Hybrid,PHEV,COFFEE 01,,70,new,kba,2026-06-18
+DE,2024-03,BYD,BYD,True,BYD,brand,Elektro (BEV),BEV,ATTO 3,,66,new,kba,2026-06-18
+DE,2024-03,BYD,BYD,True,BYD,brand,Elektro (BEV),BEV,DOLPHIN,,41,new,kba,2026-06-18
+DE,2024-03,BYD,BYD,True,BYD,brand,Elektro (BEV),BEV,SONSTIGE,,32,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,andere,other,XC40,,32,new,kba,2026-06-18
+DE,2024-03,NIO,Nio,True,Nio,brand,Elektro (BEV),BEV,ET5,,22,new,kba,2026-06-18
+DE,2024-03,BYD,BYD,True,BYD,brand,Elektro (BEV),BEV,SEAL,,21,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,Plug-in-Hybrid,PHEV,XC40,,13,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,Elektro (BEV),BEV,MARVEL,,11,new,kba,2026-06-18
+DE,2024-03,NIO,Nio,True,Nio,brand,Elektro (BEV),BEV,EL7,,11,new,kba,2026-06-18
+DE,2024-03,LOTUS,Lotus,True,Geely,owned,Elektro (BEV),BEV,ELETRE,,9,new,kba,2026-06-18
+DE,2024-03,NIO,Nio,True,Nio,brand,Elektro (BEV),BEV,ET7,,8,new,kba,2026-06-18
+DE,2024-03,LOTUS,Lotus,True,Geely,owned,andere,other,SONSTIGE,,7,new,kba,2026-06-18
+DE,2024-03,NIO,Nio,True,Nio,brand,Elektro (BEV),BEV,EL6,,6,new,kba,2026-06-18
+DE,2024-03,GWM,GWM,True,Great Wall,brand,Plug-in-Hybrid,PHEV,COFFEE 02,,5,new,kba,2026-06-18
+DE,2024-03,LOTUS,Lotus,True,Geely,owned,Elektro (BEV),BEV,SONSTIGE,,3,new,kba,2026-06-18
+DE,2024-03,MG ROEWE,MG,True,SAIC,brand,andere,other,SONSTIGE,,3,new,kba,2026-06-18
+DE,2024-03,NIO,Nio,True,Nio,brand,andere,other,SONSTIGE,,1,new,kba,2026-06-18
+DE,2024-03,VOLVO,Volvo,True,Geely,owned,andere,other,90,,1,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,GOLF,,9289,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,T-ROC,,6606,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,TIGUAN,,4899,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,PASSAT,,4483,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,OCTAVIA,,4045,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,C3,,3756,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A4,,3314,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,andere,other,DUCATO,,3272,new,kba,2026-06-18
+DE,2024-03,TESLA,TESLA,False,,,Elektro (BEV),BEV,MODEL Y,,3244,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,TRANSPORTER,,3182,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,ASTRA,,3093,new,kba,2026-06-18
+DE,2024-03,MINI,MINI,False,,,andere,other,MINI,,3059,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,TAIGO,,2868,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,CORSA,,2794,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,FABIA,,2621,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,andere,other,SANDERO,,2594,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,andere,other,"MIRAGE, SPACE STAR",,2569,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,FORMENTOR,,2514,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,POLO,,2424,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,T-CROSS,,2345,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,ATECA,,2342,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Hybrid (ohne Plug-in),HEV,GOLF,,2330,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,LEON,,2314,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,"ID.4, ID.5",,2248,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,KAROQ,,2198,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,PUMA,,2138,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,YARIS,,2017,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Hybrid (ohne Plug-in),HEV,QASHQAI,,1977,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,KAMIQ,,1943,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X3,,1915,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,KODIAQ,,1899,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Hybrid (ohne Plug-in),HEV,500,,1881,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,3ER,,1859,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,GRANDLAND X,,1854,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,AYGO,,1841,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,IBIZA,,1827,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,2ER,,1801,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,"TRANSIT, TOURNEO",,1786,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,CEED,,1762,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,COROLLA,,1757,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,andere,other,DUSTER,,1695,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A3,,1638,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,"GLK, GLC",,1628,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,ARONA,,1588,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,TOURAN,,1559,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,C-KLASSE,,1530,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,CADDY,,1530,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,Q3,,1480,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,1ER,,1476,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,TUCSON,,1468,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,911,,1364,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,C4,,1301,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,5ER,,1295,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,SPORTAGE,,1292,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,3ER,,1289,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,JUMPER,,1283,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,Elektro (BEV),BEV,BORN,,1242,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,GLA,,1241,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A6,,1226,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Elektro (BEV),BEV,ENYAQ,,1205,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,ID.3,,1186,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,Hybrid (ohne Plug-in),HEV,ASX,,1160,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,TRANSIT CUSTOM,,1133,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,MOKKA,,1118,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Elektro (BEV),BEV,Q4,,1115,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,V-KLASSE,,1074,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,A-KLASSE,,1065,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,FOCUS,,1059,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,I 10,,1055,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Hybrid (ohne Plug-in),HEV,CX-30,,1053,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,CROSSLAND X,,1024,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X5,,1020,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A1,,1015,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Hybrid (ohne Plug-in),HEV,IGNIS,,1002,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Hybrid (ohne Plug-in),HEV,CX-5,,993,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,CLA-KLASSE,,987,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,E-KLASSE,,984,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,X1,,983,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,Q2,,981,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,SUPERB,,976,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Hybrid (ohne Plug-in),HEV,2,,958,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,2008,,952,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,MACAN,,946,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,4ER,,941,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,SCALA,,931,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,Q5,,926,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,E-KLASSE,,926,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,SPRINTER,,923,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,"GLK, GLC",,916,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,C-HR,,907,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X1,,878,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Hybrid (ohne Plug-in),HEV,VITARA,,874,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,E-KLASSE,,872,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A3,,871,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,TUCSON,,871,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,andere,other,ASX,,869,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,PICANTO,,865,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,VITO,,860,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Hybrid (ohne Plug-in),HEV,SWIFT,,841,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,andere,other,JOGGER,,834,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,FOCUS,,833,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,308,,820,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A5,,802,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Elektro (BEV),BEV,KONA,,780,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Plug-in-Hybrid,PHEV,CAYENNE,,778,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,4ER,,776,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,KUGA,,776,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Plug-in-Hybrid,PHEV,KUGA,,771,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Hybrid (ohne Plug-in),HEV,X-TRAIL,,764,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,GLA,,756,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,4ER,,746,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,I 20,,732,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,208,,729,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,C5,,714,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,Plug-in-Hybrid,PHEV,LEON,,713,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Elektro (BEV),BEV,CORSA,,700,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,PROACE,,673,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Plug-in-Hybrid,PHEV,ASTRA,,671,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,Elektro (BEV),BEV,SPRING,,663,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,AUSTRAL,,642,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,I 30,,627,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,I 20,,608,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Hybrid (ohne Plug-in),HEV,3008,,605,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,Hybrid (ohne Plug-in),HEV,LEON,,598,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,I 30,,596,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Elektro (BEV),BEV,Q8,,586,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,"ML-KLASSE, GLE",,585,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Elektro (BEV),BEV,500,,573,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,andere,other,JUKE,,566,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,CLIO,,552,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,TRANSIT CONNECT,,549,new,kba,2026-06-18
+DE,2024-03,TESLA,TESLA,False,,,Elektro (BEV),BEV,MODEL 3,,545,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,ARTEON,,542,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,CRAFTER,,540,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,C-KLASSE,,536,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,GLB,,531,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Elektro (BEV),BEV,IONIQ5,,521,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,A6,,520,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Hybrid (ohne Plug-in),HEV,CX-60,,517,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,3ER,,516,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,B-KLASSE,,515,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,TARRACO,,507,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,6,,495,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,ID. BUZZ,,494,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,KONA,,492,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Elektro (BEV),BEV,MOKKA,,490,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,Z4,,476,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,Hybrid (ohne Plug-in),HEV,C5,,474,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,G-KLASSE,,471,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,5ER,,462,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X1,,457,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,"ML-KLASSE, GLE",,457,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,Plug-in-Hybrid,PHEV,FORMENTOR,,453,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,A3,,448,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Elektro (BEV),BEV,EV6,,445,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,X1,,438,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,KUGA,,431,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,BOXER,,430,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Hybrid (ohne Plug-in),HEV,SX4,,425,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Hybrid (ohne Plug-in),HEV,OCTAVIA,,410,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,STARIA,,409,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,3008,,406,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,RAV 4,,401,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Elektro (BEV),BEV,NIRO,,400,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,CLA-KLASSE,,393,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Hybrid (ohne Plug-in),HEV,CORSA,,388,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Hybrid (ohne Plug-in),HEV,5008,,388,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X4,,385,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Elektro (BEV),BEV,BZ4,,384,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,andere,other,AVENGER,,366,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Plug-in-Hybrid,PHEV,CX-60,,354,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,"GL-KLASSE, GLS",,350,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,2,,348,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,"ML-KLASSE, GLE",,348,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Hybrid (ohne Plug-in),HEV,PANDA,,347,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Hybrid (ohne Plug-in),HEV,JUKE,,342,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Hybrid (ohne Plug-in),HEV,3,,340,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,CITAN,,338,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,A-KLASSE,,336,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,IX,,335,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,KANGOO,,334,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,BAYON,,329,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,TRAFIC,,329,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,5ER,,327,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,STONIC,,324,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Hybrid (ohne Plug-in),HEV,GRANDLAND X,,323,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,ESPACE,,323,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,5008,,311,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,X3,,310,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Elektro (BEV),BEV,IONIQ6,,302,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,andere,other,TOWNSTAR,,301,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,TOUAREG,,297,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,CAPTUR,,296,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,BOXSTER,,292,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X6,,290,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,Hybrid (ohne Plug-in),HEV,JOGGER,,289,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,GLB,,286,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Hybrid (ohne Plug-in),HEV,RENEGADE,,283,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,CEED,,283,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,DEFENDER,,282,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,CX-5,,281,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,Q3,,280,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X7,,280,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X2,,280,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,TT,,275,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,YARIS,,275,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,Plug-in-Hybrid,PHEV,ECLIPSE CROSS,,274,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,2ER,,270,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,CAYENNE,,270,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,STONIC,,269,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,CLE,,265,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Elektro (BEV),BEV,MUSTANG MACH-E,,264,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,andere,other,500,,262,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,TRANSIT COURIER,,262,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,andere,other,COLT,,261,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,ID.7,,258,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Elektro (BEV),BEV,E:NY1,,257,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Plug-in-Hybrid,PHEV,TUCSON,,250,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,CLA-KLASSE,,249,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,GLB,,242,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Elektro (BEV),BEV,ZOE,,241,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,GLA,,228,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,UP,,228,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,andere,other,PRIMASTAR,,221,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,S-KLASSE,,217,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Elektro (BEV),BEV,SONSTIGE,,211,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Plug-in-Hybrid,PHEV,CEED,,211,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,CLIO,,211,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Hybrid (ohne Plug-in),HEV,COMPASS,,207,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,X5,,198,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,8ER,,198,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,KONA,,197,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,GLA,,197,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,Q8,,193,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,MASTER,,185,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,Plug-in-Hybrid,PHEV,ASX,,179,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,TWINGO,,179,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Hybrid (ohne Plug-in),HEV,TIGUAN,,178,new,kba,2026-06-18
+DE,2024-03,MINI,MINI,False,,,Hybrid (ohne Plug-in),HEV,MINI,,176,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Elektro (BEV),BEV,ASTRA,,170,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Hybrid (ohne Plug-in),HEV,PASSAT,,170,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Elektro (BEV),BEV,TWINGO,,169,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,CAYMAN,,168,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A5,,165,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A8,,164,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Hybrid (ohne Plug-in),HEV,HR-V,,164,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Elektro (BEV),BEV,208,,164,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,ARKANA,,163,new,kba,2026-06-18
+DE,2024-03,ALFA ROMEO,ALFA ROMEO,False,,,andere,other,STELVIO,,162,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,andere,other,OUTBACK,,161,new,kba,2026-06-18
+DE,2024-03,ALFA ROMEO,ALFA ROMEO,False,,,andere,other,GIULIA,,158,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,RANGE ROVER EVOQUE,,158,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,TOUAREG,,157,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Elektro (BEV),BEV,E-TRON GT,,156,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,A-KLASSE,,156,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,Q5,,153,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Plug-in-Hybrid,PHEV,SPORTAGE,,151,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,Plug-in-Hybrid,PHEV,TARRACO,,151,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A4,,149,new,kba,2026-06-18
+DE,2024-03,ALFA ROMEO,ALFA ROMEO,False,,,Hybrid (ohne Plug-in),HEV,TONALE,,147,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,UP,,147,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,X2,,144,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,R8,,142,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,MX-5,,140,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,SORENTO,,134,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,X3,,133,new,kba,2026-06-18
+DE,2024-03,MAN,MAN,False,,,andere,other,TGE,,133,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,X2,,132,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,7ER,,129,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Elektro (BEV),BEV,SOUL,,129,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,S-KLASSE,,129,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,V-KLASSE,,128,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,MEGANE,,127,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,B-KLASSE,,125,new,kba,2026-06-18
+DE,2024-03,MINI,MINI,False,,,Elektro (BEV),BEV,MINI,,122,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,SONSTIGE,,121,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Elektro (BEV),BEV,Q6,,120,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,RANGE ROVER SPORT,,118,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,TRANSPORTER,,117,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,DISCOVERY SPORT,,114,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,KOLEOS,,114,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,RANGE ROVER VELAR,,113,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,LANDCRUISER,,110,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,PUMA,,109,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,SL,,109,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Hybrid (ohne Plug-in),HEV,CIVIC,,108,new,kba,2026-06-18
+DE,2024-03,IVECO,IVECO,False,,,andere,other,DAILY,,108,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,S-KLASSE,,108,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,SONSTIGE,,105,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,Q8,,104,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Hybrid (ohne Plug-in),HEV,208,,104,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,XM,,102,new,kba,2026-06-18
+DE,2024-03,SSANGYONG,SSANGYONG,False,,,andere,other,TIVOLI,,102,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,NIRO,,101,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,AMG GT,,99,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,andere,other,DS7 CROSSBACK,,98,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Plug-in-Hybrid,PHEV,MX-30,,98,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Hybrid (ohne Plug-in),HEV,JAZZ,,96,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Elektro (BEV),BEV,EV9,,94,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,andere,other,DS4,,90,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,Hybrid (ohne Plug-in),HEV,FORESTER,,90,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,andere,other,F-TYPE,,89,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,508,,88,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,MOVANO,,87,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,B-KLASSE,,86,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Plug-in-Hybrid,PHEV,508,,86,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,MUSTANG,,85,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,SL,,85,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,andere,other,WRANGLER,,83,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X3,,82,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,Hybrid (ohne Plug-in),HEV,COLT,,82,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,SONSTIGE,,81,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,Hybrid (ohne Plug-in),HEV,SONSTIGE,,81,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Elektro (BEV),BEV,MEGANE,,80,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Hybrid (ohne Plug-in),HEV,CR-V,,79,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,2ER,,78,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,RANGE ROVER,,78,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Elektro (BEV),BEV,7ER,,75,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Plug-in-Hybrid,PHEV,GRANDLAND X,,75,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,Q7,,73,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Hybrid (ohne Plug-in),HEV,ZR-V,,72,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Elektro (BEV),BEV,TAYCAN,,71,new,kba,2026-06-18
+DE,2024-03,LAMBORGHINI,LAMBORGHINI,False,,,andere,other,URUS,,70,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,RANGE ROVER SPORT,,69,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Plug-in-Hybrid,PHEV,RAV 4,,69,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,GR 86,,69,new,kba,2026-06-18
+DE,2024-03,ALFA ROMEO,ALFA ROMEO,False,,,andere,other,TONALE,,68,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,C-KLASSE,,68,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,7ER,,67,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,Elektro (BEV),BEV,C4,,67,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Plug-in-Hybrid,PHEV,NIRO,,67,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,NX,,67,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,JUMPY,,66,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Hybrid (ohne Plug-in),HEV,DISCOVERY,,66,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Elektro (BEV),BEV,LEAF,,65,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,FIESTA,,64,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,CAPTUR,,64,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Hybrid (ohne Plug-in),HEV,A7,,63,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,Plug-in-Hybrid,PHEV,296,,63,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Plug-in-Hybrid,PHEV,SORENTO,,63,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Hybrid (ohne Plug-in),HEV,TIPO,,62,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Plug-in-Hybrid,PHEV,OCTAVIA,,62,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Hybrid (ohne Plug-in),HEV,SWACE,,62,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Plug-in-Hybrid,PHEV,C-HR,,62,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Plug-in-Hybrid,PHEV,NX,,60,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,408,,60,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,RANGE ROVER EVOQUE,,55,new,kba,2026-06-18
+DE,2024-03,ALPINE,ALPINE,False,,,andere,other,A110,,54,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Hybrid (ohne Plug-in),HEV,F-PACE,,54,new,kba,2026-06-18
+DE,2024-03,BENTLEY,BENTLEY,False,,,andere,other,CONTINENTAL,,53,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,ZAFIRA LIFE,,53,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,LBX,,52,new,kba,2026-06-18
+DE,2024-03,LAMBORGHINI,LAMBORGHINI,False,,,andere,other,SONSTIGE,,51,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,andere,other,ROMA,,50,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,RANGE ROVER VELAR,,50,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,AMG GT,,49,new,kba,2026-06-18
+DE,2024-03,SSANGYONG,SSANGYONG,False,,,andere,other,KORANDO,,49,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Elektro (BEV),BEV,COMBO,,48,new,kba,2026-06-18
+DE,2024-03,TESLA,TESLA,False,,,Elektro (BEV),BEV,MODEL S,,48,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Elektro (BEV),BEV,AVENGER,,47,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Hybrid (ohne Plug-in),HEV,E-PACE,,45,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,Plug-in-Hybrid,PHEV,DS7 CROSSBACK,,44,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Plug-in-Hybrid,PHEV,COMPASS,,44,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,andere,other,SONSTIGE,,44,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Plug-in-Hybrid,PHEV,3008,,44,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Plug-in-Hybrid,PHEV,308,,44,new,kba,2026-06-18
+DE,2024-03,SSANGYONG,SSANGYONG,False,,,andere,other,REXTON,,43,new,kba,2026-06-18
+DE,2024-03,INEOS,INEOS,False,,,andere,other,GRENADIER,,42,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,RX,,42,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,E-KLASSE,,42,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,CITAN,,41,new,kba,2026-06-18
+DE,2024-03,SSANGYONG,SSANGYONG,False,,,andere,other,TORRES,,41,new,kba,2026-06-18
+DE,2024-03,TESLA,TESLA,False,,,Elektro (BEV),BEV,MODEL X,,41,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,GV70,,40,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,andere,other,RANGE ROVER VELAR,,39,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Elektro (BEV),BEV,ARIYA,,38,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Elektro (BEV),BEV,2008,,37,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,andere,other,PANAMERA,,36,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,andere,other,PUROSANGUE,,35,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,andere,other,PANDA,,35,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,andere,other,F-PACE,,35,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,SPORTAGE,,35,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X4,,34,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,E-KLASSE COUPE,,34,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Elektro (BEV),BEV,ZAFIRA LIFE,,34,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,andere,other,BRZ,,34,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,Plug-in-Hybrid,PHEV,SF90,,33,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,andere,other,SONSTIGE,,33,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Plug-in-Hybrid,PHEV,EXPLORER,,33,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,FIESTA,,32,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,SORENTO,,32,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,UX,,32,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Elektro (BEV),BEV,SONSTIGE,,32,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,A7,,31,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Elektro (BEV),BEV,600,,31,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,andere,other,XV,,31,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,andere,other,SONSTIGE,,29,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,A8,,28,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,DISCOVERY SPORT,,27,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Plug-in-Hybrid,PHEV,RX,,27,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Elektro (BEV),BEV,KANGOO,,27,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,SUPRA,,26,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,8ER,,24,new,kba,2026-06-18
+DE,2024-03,FISKER,FISKER,False,,,Elektro (BEV),BEV,OCEAN,,24,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,PASSAT,,24,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,Plug-in-Hybrid,PHEV,CR-V,,23,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Elektro (BEV),BEV,I-PACE,,23,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,ES,,23,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Plug-in-Hybrid,PHEV,PANAMERA,,23,new,kba,2026-06-18
+DE,2024-03,BENTLEY,BENTLEY,False,,,andere,other,BENTAYGA,,22,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,SANTA FE,,22,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Hybrid (ohne Plug-in),HEV,XF,,22,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Plug-in-Hybrid,PHEV,RENEGADE,,22,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Hybrid (ohne Plug-in),HEV,SONSTIGE,,21,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,Elektro (BEV),BEV,BERLINGO,,21,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,TRANSIT CUSTOM,,21,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,VITO,,21,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,Elektro (BEV),BEV,SOLTERRA,,21,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,SONSTIGE,,20,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,Plug-in-Hybrid,PHEV,C5,,20,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,AMG GT,,20,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,MIRAI,,20,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,GV80,,19,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,RIO,,19,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,andere,other,DEFENDER,,19,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,VIVARO,,19,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Elektro (BEV),BEV,RIFTER,,19,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Elektro (BEV),BEV,SCENIC,,19,new,kba,2026-06-18
+DE,2024-03,ASTON MARTIN,ASTON MARTIN,False,,,andere,other,DBX,,18,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,andere,other,SONSTIGE,,18,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Plug-in-Hybrid,PHEV,F-PACE,,18,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,DEFENDER,,18,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,Elektro (BEV),BEV,MX-30,,18,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Elektro (BEV),BEV,"GLK, GLC",,18,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,S-KLASSE,,18,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Plug-in-Hybrid,PHEV,408,,18,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Hybrid (ohne Plug-in),HEV,RAFALE,,17,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,SONSTIGE,,16,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Plug-in-Hybrid,PHEV,SANTA FE,,16,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Plug-in-Hybrid,PHEV,SUPERB,,16,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Elektro (BEV),BEV,SONSTIGE,,16,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,Q7,,15,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Plug-in-Hybrid,PHEV,E-PACE,,15,new,kba,2026-06-18
+DE,2024-03,MASERATI,MASERATI,False,,,andere,other,GRECALE,,15,new,kba,2026-06-18
+DE,2024-03,MASERATI,MASERATI,False,,,Hybrid (ohne Plug-in),HEV,GRECALE,,14,new,kba,2026-06-18
+DE,2024-03,MASERATI,MASERATI,False,,,andere,other,SONSTIGE,,14,new,kba,2026-06-18
+DE,2024-03,ROLLS ROYCE,ROLLS ROYCE,False,,,andere,other,SONSTIGE,,14,new,kba,2026-06-18
+DE,2024-03,ALFA ROMEO,ALFA ROMEO,False,,,Plug-in-Hybrid,PHEV,TONALE,,13,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,S-MAX,,13,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Hybrid (ohne Plug-in),HEV,CLS,,13,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,"GL-KLASSE, GLS",,13,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Plug-in-Hybrid,PHEV,PRIUS,,13,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Hybrid (ohne Plug-in),HEV,SONSTIGE,,13,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,andere,other,BERLINGO,,12,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Hybrid (ohne Plug-in),HEV,SANTA FE,,12,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,Plug-in-Hybrid,PHEV,RANGE ROVER,,12,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Hybrid (ohne Plug-in),HEV,LM,,12,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,Plug-in-Hybrid,PHEV,CAPTUR,,12,new,kba,2026-06-18
+DE,2024-03,ROLLS ROYCE,ROLLS ROYCE,False,,,Elektro (BEV),BEV,SPECTRE,,12,new,kba,2026-06-18
+DE,2024-03,CADILLAC,CADILLAC,False,,,andere,other,ESCALADE,,11,new,kba,2026-06-18
+DE,2024-03,CITROEN,CITROEN,False,,,Elektro (BEV),BEV,JUMPY,,11,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,Elektro (BEV),BEV,RZ,,11,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,COMBO,,11,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,Plug-in-Hybrid,PHEV,DS4,,10,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,G70,,10,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,andere,other,RANGE ROVER,,10,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,andere,other,LC,,10,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Elektro (BEV),BEV,EXPERT,,10,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,Hybrid (ohne Plug-in),HEV,XV,,10,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Elektro (BEV),BEV,PROACE,,10,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,Q8,,9,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,Elektro (BEV),BEV,DS3,,9,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Elektro (BEV),BEV,GV60,,9,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Plug-in-Hybrid,PHEV,GRAND CHEROKEE,,9,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,"GLK, GLC",,9,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,Elektro (BEV),BEV,308,,9,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Hybrid (ohne Plug-in),HEV,911,,9,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,Plug-in-Hybrid,PHEV,ACROSS,,9,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,ARTEON,,9,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Elektro (BEV),BEV,DOBLO,,8,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,GALAXY,,8,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,EXPERT,,8,new,kba,2026-06-18
+DE,2024-03,ROLLS ROYCE,ROLLS ROYCE,False,,,andere,other,CULLINAN,,8,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Hybrid (ohne Plug-in),HEV,SUPERB,,8,new,kba,2026-06-18
+DE,2024-03,SUBARU,SUBARU,False,,,andere,other,IMPREZA,,8,new,kba,2026-06-18
+DE,2024-03,ASTON MARTIN,ASTON MARTIN,False,,,andere,other,SONSTIGE,,7,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Elektro (BEV),BEV,SONSTIGE,,7,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,Plug-in-Hybrid,PHEV,Q7,,7,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,Plug-in-Hybrid,PHEV,X2,,7,new,kba,2026-06-18
+DE,2024-03,FORD,FORD,False,,,Hybrid (ohne Plug-in),HEV,"TRANSIT, TOURNEO",,7,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,Elektro (BEV),BEV,GV70,,7,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,SL,,7,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,CLS,,7,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,SONSTIGE,,7,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,HIGHLANDER,,7,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X5,,6,new,kba,2026-06-18
+DE,2024-03,DACIA,DACIA,False,,,andere,other,SONSTIGE,,6,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,andere,other,DS3,,6,new,kba,2026-06-18
+DE,2024-03,IVECO,IVECO,False,,,andere,other,SONSTIGE,,6,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,Hybrid (ohne Plug-in),HEV,XE,,6,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,andere,other,XF,,6,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,STINGER,,6,new,kba,2026-06-18
+DE,2024-03,PEUGEOT,PEUGEOT,False,,,andere,other,RIFTER,,6,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,SCENIC,,6,new,kba,2026-06-18
+DE,2024-03,VINFAST,VINFAST,False,,,Elektro (BEV),BEV,VF 8,,6,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,TIGUAN,,6,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,SONSTIGE,,5,new,kba,2026-06-18
+DE,2024-03,JEEP,JEEP,False,,,Plug-in-Hybrid,PHEV,WRANGLER,,5,new,kba,2026-06-18
+DE,2024-03,LUCID,LUCID,False,,,Elektro (BEV),BEV,AIR,,5,new,kba,2026-06-18
+DE,2024-03,MASERATI,MASERATI,False,,,andere,other,LEVANTE,,5,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,andere,other,E-KLASSE COUPE,,5,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,Elektro (BEV),BEV,TOWNSTAR,,5,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,Hybrid (ohne Plug-in),HEV,ASTRA,,5,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,Plug-in-Hybrid,PHEV,KODIAQ,,5,new,kba,2026-06-18
+DE,2024-03,HYUNDAI,HYUNDAI,False,,,andere,other,BAYON,,4,new,kba,2026-06-18
+DE,2024-03,JAGUAR,JAGUAR,False,,,andere,other,XE,,4,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Elektro (BEV),BEV,SONSTIGE,,4,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,andere,other,SONSTIGE,,4,new,kba,2026-06-18
+DE,2024-03,MAN,MAN,False,,,andere,other,SONSTIGE,,4,new,kba,2026-06-18
+DE,2024-03,SEAT,SEAT,False,,,andere,other,SONSTIGE,,4,new,kba,2026-06-18
+DE,2024-03,SSANGYONG,SSANGYONG,False,,,Elektro (BEV),BEV,KORANDO,,4,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,SONSTIGE,,4,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A6,,3,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X6,,3,new,kba,2026-06-18
+DE,2024-03,HONDA,HONDA,False,,,andere,other,CIVIC,,3,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,andere,other,SONSTIGE,,3,new,kba,2026-06-18
+DE,2024-03,MERCEDES,MERCEDES,False,,,Plug-in-Hybrid,PHEV,CLE,,3,new,kba,2026-06-18
+DE,2024-03,MINI,MINI,False,,,Plug-in-Hybrid,PHEV,MINI,,3,new,kba,2026-06-18
+DE,2024-03,NISSAN,NISSAN,False,,,andere,other,QASHQAI,,3,new,kba,2026-06-18
+DE,2024-03,SKODA,SKODA,False,,,andere,other,SONSTIGE,,3,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,Hybrid (ohne Plug-in),HEV,CAMRY,,3,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,A7,,2,new,kba,2026-06-18
+DE,2024-03,AUDI,AUDI,False,,,andere,other,Q5,,2,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,5ER,,2,new,kba,2026-06-18
+DE,2024-03,DS,DS,False,,,andere,other,SONSTIGE,,2,new,kba,2026-06-18
+DE,2024-03,FERRARI,FERRARI,False,,,andere,other,296,,2,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,Elektro (BEV),BEV,ULYSSE,,2,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,andere,other,RANGE ROVER SPORT,,2,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,SONSTIGE,,2,new,kba,2026-06-18
+DE,2024-03,PORSCHE,PORSCHE,False,,,Plug-in-Hybrid,PHEV,SONSTIGE,,2,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,CAMRY,,2,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,RAV 4,,2,new,kba,2026-06-18
+DE,2024-03,VW,VW,False,,,Plug-in-Hybrid,PHEV,GOLF,,2,new,kba,2026-06-18
+DE,2024-03,BMW,BMW,False,,,andere,other,X7,,1,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,andere,other,600,,1,new,kba,2026-06-18
+DE,2024-03,FIAT,FIAT,False,,,andere,other,TIPO,,1,new,kba,2026-06-18
+DE,2024-03,KIA,KIA,False,,,Hybrid (ohne Plug-in),HEV,RIO,,1,new,kba,2026-06-18
+DE,2024-03,LAND ROVER,LAND ROVER,False,,,andere,other,SONSTIGE,,1,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,andere,other,LBX,,1,new,kba,2026-06-18
+DE,2024-03,LEXUS,LEXUS,False,,,andere,other,UX,,1,new,kba,2026-06-18
+DE,2024-03,MAZDA,MAZDA,False,,,andere,other,CX-60,,1,new,kba,2026-06-18
+DE,2024-03,MITSUBISHI,MITSUBISHI,False,,,andere,other,SONSTIGE,,1,new,kba,2026-06-18
+DE,2024-03,OPEL,OPEL,False,,,andere,other,SONSTIGE,,1,new,kba,2026-06-18
+DE,2024-03,RENAULT,RENAULT,False,,,andere,other,ARKANA,,1,new,kba,2026-06-18
+DE,2024-03,SUZUKI,SUZUKI,False,,,andere,other,SX4,,1,new,kba,2026-06-18
+DE,2024-03,TOYOTA,TOYOTA,False,,,andere,other,COROLLA,,1,new,kba,2026-06-18

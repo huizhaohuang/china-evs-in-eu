@@ -1,0 +1,14 @@
+# Raw microdata is local-only — never pushed (SPEC §8/§9).
+data/raw/
+
+# Generated dashboard previews (regenerate via dashboard/render_preview.py)
+dashboard/_preview/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store

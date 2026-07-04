@@ -1,0 +1,40 @@
+brand_raw_pattern,brand,group,ownership_country,is_china,china_category
+^BYD,BYD,BYD,CN,true,brand
+^MG\b,MG,SAIC,CN,true,brand
+^OMODA,Omoda,Chery,CN,true,brand
+^JAECOO,Jaecoo,Chery,CN,true,brand
+^CHERY,Chery,Chery,CN,true,brand
+^LEAPMOTOR,Leapmotor,Leapmotor,CN,true,brand
+^DEEPAL,Deepal,Changan,CN,true,brand
+^XPENG,Xpeng,Xpeng,CN,true,brand
+^LYNK,Lynk & Co,Geely,CN,true,brand
+^GEELY,Geely,Geely,CN,true,brand
+^ZEEKR,Zeekr,Geely,CN,true,brand
+^DONGFENG,Dongfeng,Dongfeng,CN,true,brand
+^DFSK,DFSK,Dongfeng,CN,true,brand
+^FAW\b,FAW,FAW,CN,true,brand
+^NIO\b,Nio,Nio,CN,true,brand
+^BAIC,BAIC,BAIC,CN,true,brand
+^LIVAN,Livan,Geely,CN,true,brand
+^XIAOMI,Xiaomi,Xiaomi,CN,true,brand
+^SHINERAY,Shineray,Shineray,CN,true,brand
+^ZHIDOU,Zhidou,Zhidou,CN,true,brand
+^EVEASY,Eveasy,Eveasy,CN,true,brand
+^VOYAH,Voyah,Dongfeng,CN,true,brand
+^YOOUDOOO,Yooudooo,BAW,CN,true,brand
+HUMAN HORIZONS,HiPhi,Human Horizons,CN,true,brand
+^GWM,GWM,Great Wall,CN,true,brand
+^JAC\b,JAC,JAC,CN,true,brand
+^MAXUS,Maxus,SAIC,CN,true,brand
+^VOLVO,Volvo,Geely,CN,true,owned
+^POLESTAR,Polestar,Geely,CN,true,owned
+\bSMART\b,Smart,Geely,CN,true,owned
+^LOTUS,Lotus,Geely,CN,true,owned
+^EBRO,Ebro,Chery,ES,true,rebadge
+^DR\b,DR,DR Automobiles,IT,true,rebadge
+^EVO\b,EVO,DR Automobiles,IT,true,rebadge
+^TIGER,Tiger,DR Automobiles,IT,true,rebadge
+^SPORTEQUIPE,Sportequipe,DR Automobiles,IT,true,rebadge
+^SWM\b,SWM,Shineray,IT,true,rebadge
+^ICKX,Ickx,DR Automobiles,IT,true,rebadge
+^EMC\b,EMC,Yudo,IT,true,rebadge

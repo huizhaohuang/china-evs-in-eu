@@ -1,0 +1,6 @@
+# Dashboard-only deps (decoupled from the ETL's requirements.txt).
+# Streamlit Community Cloud installs these; the app reads committed CSVs only.
+streamlit>=1.30
+pandas>=2
+altair>=6          # >=6 required for pandas 3.0 compatibility
+vl-convert-python  # optional: headless PNG export (HTML works without it)

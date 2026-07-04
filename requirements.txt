@@ -1,0 +1,17 @@
+# Complete, pinned dependencies for the whole repo.
+# Streamlit Community Cloud installs THIS file (it reads requirements.txt from the
+# repository root) at deploy time. dashboard/requirements.txt is the dashboard-only
+# subset kept for local use.
+
+# --- Dashboard (what Streamlit Cloud runs; reads only data/processed view CSVs) ---
+streamlit>=1.30,<2
+altair>=6,<7            # >=6 required for pandas 3.0 compatibility
+vl-convert-python>=1    # headless PNG export (previews); optional at runtime
+pandas>=2.2,<4
+
+# --- Pipeline / ETL (offline; not needed to view the dashboard) ---
+pydantic>=1.10,<2
+pyarrow>=14
+openpyxl>=3.1
+pdfplumber>=0.11
+pytest>=7

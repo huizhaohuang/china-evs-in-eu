@@ -1,0 +1,32 @@
+country,powertrain_raw,powertrain
+ES,BEV,BEV
+ES,PHEV,PHEV
+ES,REEV,EREV
+ES,HEV,HEV
+ES,FCEV,other
+ES,PROP:0,other
+ES,PROP:1,other
+ES,PROP:2,BEV
+ES,PROP:6,other
+ES,PROP:7,other
+ES,PROP:8,other
+ES,PROP:C,other
+ES,PROP:BLANK,other
+NL,Elektriciteit,BEV
+NL,OVC-HEV,PHEV
+NL,NOVC-HEV,HEV
+NL,Benzine,other
+NL,Diesel,other
+NL,Benzine+LPG,other
+DE,Elektro (BEV),BEV
+DE,Plug-in-Hybrid,PHEV
+DE,Hybrid (ohne Plug-in),HEV
+DE,andere,other
+IT,elettrica,BEV
+IT,ibrida plug-in,PHEV
+IT,range extender,PHEV
+IT,ibrida,HEV
+IT,benzina,other
+IT,gasolio,other
+IT,gpl,other
+IT,metano,other
